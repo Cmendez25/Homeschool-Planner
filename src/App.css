@@ -1,31 +1,59 @@
-.App {
-  text-align: center;
+.container {
+  padding: 24px;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  max-width: 760px;
+  margin: 0 auto;
 }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* cards & text */
+.card {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 16px;
+  background: #fff;
+  margin-bottom: 16px;
+  box-shadow: 0 10px 20px rgba(0,0,0,.03);
 }
+.form-box h2, .card h2 { margin-top: 0; }
+.muted { color: #6b7280; }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+/* inputs */
+label { display: block; margin-top: 10px; font-size: 0.9rem; color: #4b5563; }
+input, select, textarea {
+  width: 90%;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  margin-top: 4px;
+  background: #fff;
 }
+textarea { min-height: 80px; resize: vertical; }
 
-.App-link {
-  color: #61dafb;
-}
 
-.heart {
-  color: #ff0000;
+button {
+  margin-top: 12px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  background: #2563eb;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
 }
+button:hover { background: #1d4ed8; }
+button.danger { background: #dc2626; }
+button.danger:hover { background: #b91c1c; }
 
-.small {
-  font-size: 0.75rem;
+.lesson-list { list-style: none; padding: 0; display: grid; gap: 12px; }
+.lesson {
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 12px;
+  background: #fff;
 }
+.lesson.done { opacity: 0.8; }
+.lesson-top { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.pill { padding: 2px 8px; border: 1px solid #d1d5db; border-radius: 999px; }
+.notes { margin: 8px 0 0; }
+.actions { margin-top: 8px; }
